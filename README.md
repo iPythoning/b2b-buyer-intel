@@ -75,4 +75,4 @@ mkdir -p ~/.claude/skills && ln -s "$(pwd)/b2b-buyer-intel" ~/.claude/skills/b2b
 
 ## License
 
-[MIT](LICENSE) — 提示词与信息图可自由使用、修改、分发，保留出处署名即可。
+MIT with an additional No-Claude restriction. See [LICENSE](LICENSE). Versions published before this change remain available under the MIT License.
